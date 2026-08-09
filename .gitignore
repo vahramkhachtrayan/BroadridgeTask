@@ -1,0 +1,16 @@
+# Build directory
+build/
+
+# Generated CMake/Conan user presets
+CMakeUserPresets.json
+
+# Runtime-generated output
+market_data.txt
+
+# VS Code local settings
+.vscode/
+
+# Common temporary files
+*.log
+*.tmp
+*~

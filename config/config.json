@@ -1,0 +1,10 @@
+{
+    "symbols": [
+        "btcusdt",
+        "ethusdt",
+        "bnbusdt"
+    ],
+    "window_ms": 10000,
+    "flush_interval_ms": 2000,
+    "output_file": "market_data.txt"
+}
